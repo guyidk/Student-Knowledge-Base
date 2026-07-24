@@ -45,12 +45,6 @@ function Header() {
               Calendar
             </Link>
           </Button>
-
-          <Button asChild variant="ghost">
-            <Link href="/dashboard">
-              Dashboard
-            </Link>
-          </Button>
         </nav>
       </div>
 

@@ -72,20 +72,15 @@ Built with **Next.js**, **TypeScript**, **Prisma**, **PostgreSQL**, and **shadcn
 
 ## Screenshots
 
-### Dashboard
-
-![alt text](image.png)
 ### Notes
-
-*Add screenshot here*
+![alt text](image-2.png)
 
 ### Tasks
-
-*Add screenshot here*
+![alt text](image.png)
+![alt text](image-1.png)
 
 ### Calendar
-
-*Add screenshot here*
+![alt text](image-3.png)
 
 ---
 
